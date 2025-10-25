@@ -1,0 +1,52 @@
+.topIconContainer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem; /* 64px */
+  height: 4rem; /* 64px */
+  background-color: #6366f1;
+  border-radius: 1rem; /* 16px */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+.zapIcon {
+  width: 2rem; /* 32px */
+  height: 2rem; /* 32px */
+  color: #ffffff; /* White icon color */
+  stroke: #ffffff;
+}
+
+.iconWrapper {
+  width: 2.5rem; /* w-10 */
+  height: 2.5rem; /* h-10 */
+  background-color: #eff6ff; /* bg-blue-50 */
+  border-radius: 0.5rem; /* rounded-lg */
+  display: flex; /* flex */
+  align-items: center; /* items-center */
+  justify-content: center; /* justify-center */
+  margin-bottom: 1rem; /* mb-4 */
+}
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #6366f1;
+}
+.buttonCustom {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem; /* 8px */
+  background-color: #6366f1; /* Replace with actual color */
+  color: #ffffff;
+  padding: 1rem 2rem; /* py-4 px-8 */
+  border-radius: 0.75rem; /* 12px */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05), 0 0 0 0 rgba(99, 102, 241, 0.25); /* shadow-primary/25 approx */
+  transition: all 0.2s ease-in-out;
+}
+
+.buttonCustom:hover {
+  background-color: rgba(99, 102, 241, 0.9); /* bg-primary/90 */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04), 0 0 0 4px rgba(99, 102, 241, 0.3); /* shadow-primary/30 approx */
+  transform: scale(1.05);
+}

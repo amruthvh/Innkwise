@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Run App Server",
+      "program": "${workspaceFolder}/index.js",
+      "env": {
+        "MODE": "server",
+        "SERVER_TYPE": "app",
+        "PORT": "3001"
+      }
+    }
+  ]
+}

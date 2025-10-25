@@ -1,0 +1,20 @@
+.customDisplayCentre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.custom-text {
+  font-size: 1.25rem; /* 20px */
+  line-height: 1.75rem; /* 28px */
+  color: #475569; /* Slate-600 */
+  max-width: 28rem; /* 448px */
+  margin-left: auto;
+  margin-right: auto;
+}
+.heading-text {
+  font-size: 3rem; /* 48px */
+  line-height: 1; /* Tight line height */
+  font-weight: 600; /* Semibold */
+  letter-spacing: -0.01562em; /* Tight tracking */
+  color: #0f172a; /* Slate-900 */
+}
